@@ -1,10 +1,16 @@
 # atlas-021-smartguitarpedal
 
-Neural-network guitar pedal modeler
+**Pedal imprint** · Tune pedal asymmetry, drive and tone.
+
+![Atlas 021 Pedal imprint CLAP editor with Grind, Symmetry, Tone and Body controls](docs/screenshot.png)
+
+[More in Amps and pedals](https://github.com/offlineartisan/gedk-atlas#amps-and-pedals) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [GuitarML/SmartGuitarPedal](https://github.com/GuitarML/SmartGuitarPedal) (Apache-2.0) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Neural-network guitar pedal modeler
 
 ## Download (Linux & macOS CLAP)
 
